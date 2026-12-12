@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enzo Sonego — Desenvolvedor web em formação</title>
+  <meta name="description" content="Portfólio de Enzo Sonego: projetos web, sistemas escolares e experiências digitais construídas com HTML, CSS, JavaScript, PHP e SQL.">
+  <meta name="author" content="Enzo Sonego">
+  <link rel="icon" href="favicon.png" type="image/png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enzo Sonego — Desenvolvedor web em formação">
+  <meta property="og:description" content="Portfólio de Enzo Sonego: projetos web, sistemas escolares e experiências digitais construídas com HTML, CSS, JavaScript, PHP e SQL.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Enzo Sonego — Desenvolvedor web em formação">
+  <meta name="twitter:description" content="Portfólio de Enzo Sonego: projetos web, sistemas escolares e experiências digitais construídas com HTML, CSS, JavaScript, PHP e SQL.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- Ícones (usados em todo o site com <use href="#i-nome">) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-arrow-down-right" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+  <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/><path d="M11 8v6"/></symbol>
+  <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/></symbol>
+</svg>
+
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-vignette"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#inicio" aria-label="Enzo Sonego, início">
+          <img src="images/logo-enzo-completa.png" alt="Enzo Sonego Dev" class="logo">
+        </a>
+        <nav class="nav-desktop" aria-label="Principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#processo">Processo</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a href="#contato" class="btn btn-white btn-sm header-cta">Vamos conversar</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuMobile" aria-label="Abrir menu">
+          <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+      <nav class="nav-mobile" id="menuMobile" aria-label="Menu móvel" hidden>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Processo</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="badge rise" style="animation-delay:.05s"><span class="dot"></span> Disponível para novos projetos</p>
+        <h1 class="rise" style="animation-delay:.1s">Ideias que<br>ganham forma.</h1>
+        <p class="hero-lead rise" style="animation-delay:.3s">Desenvolvedor web em formação, criando interfaces, sistemas e experiências digitais com cuidado no visual e no código.</p>
+        <div class="hero-actions rise" style="animation-delay:.5s">
+          <a href="#projetos" class="btn btn-white btn-lg">Explorar projetos <svg class="icon"><use href="#i-arrow-down-right"/></svg></a>
+          <a href="#contato" class="btn btn-ghost btn-lg">Falar sobre uma ideia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats rise" style="animation-delay:.7s">
+      <div class="container stats-grid">
+        <div><div class="stat-value">7</div><div class="stat-label">Projetos no portfólio</div></div>
+        <div><div class="stat-value">HTML · CSS · JS</div><div class="stat-label">Front-end</div></div>
+        <div><div class="stat-value">PHP + SQL</div><div class="stat-label">Back-end</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section id="sobre" class="container section about">
+    <div data-animate>
+      <p class="eyebrow">01 / SOBRE MIM</p>
+      <h2 class="title">Construindo meu <span class="accent">caminho na web.</span></h2>
+    </div>
+    <div data-animate data-delay="120">
+      <p class="about-text">Meu nome é <strong>Enzo Sonego Souza</strong>. Tenho 16 anos e curso o segundo ano do ensino médio integrado ao técnico em Desenvolvimento de Tecnologias para Internet na Etec Orlando Quagliato.</p>
+      <p class="about-text">Aprendo construindo: interfaces, sistemas escolares e projetos que transformam uma ideia em algo que pode ser usado. Tenho maior domínio em front-end e também trabalho com PHP, bancos de dados e APIs.</p>
+      <div class="about-grid">
+        <div><span class="mono num">01</span><strong>Web</strong><small>interfaces responsivas e funcionais</small></div>
+        <div><span class="mono num">02</span><strong>Dados</strong><small>PHP, SQL e organização de informações</small></div>
+        <div><span class="mono num">03</span><strong>Prática</strong><small>projetos escolares e pessoais publicados</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJETOS ============ -->
+  <section id="projetos" class="section band">
+    <div class="container">
+      <div class="section-heading" data-animate>
+        <div>
+          <p class="eyebrow">02 / PROJETOS SELECIONADOS</p>
+          <h2 class="title">O código <span class="accent">em movimento.</span></h2>
+        </div>
+        <p class="heading-note">Projetos que mostram como penso, construo e resolvo problemas.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar projetos" id="filters">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter" data-filter="sistema" aria-pressed="false">Sistemas</button>
+        <button type="button" class="filter" data-filter="educativo" aria-pressed="false">Educativos</button>
+      </div>
+      <p class="muted small filters-note">Capturas reais de projetos escolares e pessoais. Projetos privados dependem de permissão para acesso ao código.</p>
+
+      <!-- Os cartões são criados pelo script.js a partir da lista PROJECTS -->
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESSO ============ -->
+  <section id="processo" class="container section">
+    <div class="section-heading" data-animate>
+      <div>
+        <p class="eyebrow">03 / COMO TRABALHO</p>
+        <h2 class="title">Clareza antes de <span class="accent">complexidade.</span></h2>
+      </div>
+      <p class="heading-note">Um processo simples para transformar uma ideia em uma entrega cuidadosa.</p>
+    </div>
+    <div class="process-grid">
+      <div data-animate data-delay="0"><div class="process-card"><span class="mono process-num">01</span><h3>Entender</h3><p>Escuto o objetivo, o público e o problema que a solução precisa resolver.</p></div></div>
+      <div data-animate data-delay="100"><div class="process-card"><span class="mono process-num">02</span><h3>Organizar</h3><p>Defino conteúdo, estrutura e o caminho mais direto para a pessoa usar o projeto.</p></div></div>
+      <div data-animate data-delay="200"><div class="process-card"><span class="mono process-num">03</span><h3>Construir</h3><p>Desenvolvo a interface e as funcionalidades, mantendo o código legível e responsivo.</p></div></div>
+      <div data-animate data-delay="300"><div class="process-card"><span class="mono process-num">04</span><h3>Testar</h3><p>Reviso os fluxos, os links, os tamanhos de tela e os detalhes antes de entregar.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============ ESPECIALIDADES ============ -->
+  <section id="especialidades" class="section band">
+    <div class="container">
+      <div class="section-heading" data-animate>
+        <div>
+          <p class="eyebrow">04 / ESPECIALIDADES</p>
+          <h2 class="title">As peças de <span class="accent">cada solução.</span></h2>
+        </div>
+        <p class="heading-note">Ferramentas que uso para dar forma às ideias.</p>
+      </div>
+
+      <div class="services-grid">
+        <div data-animate data-delay="0"><article class="service-card"><span class="service-icon" aria-hidden="true">⌘</span><h3>Sites institucionais</h3><p>Uma presença digital para apresentar sua empresa, seus serviços e suas formas de contato.</p><a href="#contato" class="link-small" data-type="Site institucional">Conversar sobre o projeto <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></article></div>
+        <div data-animate data-delay="80"><article class="service-card"><span class="service-icon" aria-hidden="true">↗</span><h3>Landing pages</h3><p>Uma página focada na sua oferta, com conteúdo claro e um caminho para a próxima ação.</p><a href="#contato" class="link-small" data-type="Landing page">Conversar sobre o projeto <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></article></div>
+        <div data-animate data-delay="160"><article class="service-card"><span class="service-icon" aria-hidden="true">⌨</span><h3>Sistemas web</h3><p>Formulários, cadastros e painéis conforme a necessidade e a viabilidade do projeto.</p><a href="#contato" class="link-small" data-type="Sistema web">Conversar sobre o projeto <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></article></div>
+        <div data-animate data-delay="0"><article class="service-card"><span class="service-icon" aria-hidden="true">⇄</span><h3>APIs e bancos de dados</h3><p>Conexões entre interfaces, serviços e dados, com escopo avaliado caso a caso.</p><a href="#contato" class="link-small" data-type="Integração de API ou banco de dados">Conversar sobre o projeto <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></article></div>
+        <div data-animate data-delay="80"><article class="service-card"><span class="service-icon" aria-hidden="true">✳</span><h3>Manutenção e melhorias</h3><p>Atualizações, correções e ajustes para cuidar de um site que já existe.</p><a href="#contato" class="link-small" data-type="Manutenção e melhorias">Conversar sobre o projeto <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></article></div>
+      </div>
+
+      <div class="tech-grid">
+        <article><h3>Front-end</h3><p class="tech-items">HTML5 · CSS3 · JavaScript</p><small>Estrutura, estilo e interação.</small></article>
+        <article><h3>Back-end</h3><p class="tech-items">PHP · APIs · Lógica de programação</p><small>Funcionalidades, integrações e aplicações.</small></article>
+        <article><h3>Banco de dados</h3><p class="tech-items">SQL · Modelagem relacional</p><small>Organização e relacionamento de dados.</small></article>
+        <article><h3>Ferramentas</h3><p class="tech-items">Git · GitHub · Ferramentas web</p><small>Versionamento e desenvolvimento.</small></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section id="contato" class="container section contact">
+    <div data-animate>
+      <p class="eyebrow">05 / CONTATO</p>
+      <h2 class="title contact-title">Vamos fazer <span class="accent">algo real.</span></h2>
+      <p class="muted contact-p1">Tem uma ideia, um projeto escolar ou uma interface para construir? Conte um pouco sobre ela.</p>
+      <p class="muted small contact-p2">O formulário abre o WhatsApp com sua mensagem preenchida. Você revisa e envia na conversa.</p>
+      <div class="contact-links">
+        <a id="whatsappBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a>
+        <a id="emailLink" class="link-small link-plain" href="#">Enviar e-mail <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a>
+        <a id="githubLink" class="link-small link-plain" href="#" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+    </div>
+
+    <div data-animate data-delay="120">
+      <form id="contactForm" class="form" aria-label="Formulário de contato">
+        <div class="field">
+          <label for="cf-name">Seu nome</label>
+          <input id="cf-name" name="name" required maxlength="80">
+        </div>
+        <div class="field">
+          <label for="cf-contact">E-mail ou telefone</label>
+          <input id="cf-contact" name="contact" required maxlength="120" aria-describedby="cf-contact-error">
+          <p id="cf-contact-error" class="field-error" hidden>Informe um e-mail válido ou um telefone com pelo menos 8 dígitos.</p>
+        </div>
+        <div class="field">
+          <label for="cf-type">Tipo de projeto</label>
+          <select id="cf-type" name="type" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option>Site institucional</option>
+            <option>Landing page</option>
+            <option>Sistema web</option>
+            <option>Integração de API ou banco de dados</option>
+            <option>Manutenção e melhorias</option>
+            <option>Outro projeto</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-desc">O que você tem em mente?</label>
+          <textarea id="cf-desc" name="description" required rows="4" maxlength="1000"></textarea>
+        </div>
+        <div class="field">
+          <label for="cf-budget">Faixa de orçamento (opcional)</label>
+          <select id="cf-budget" name="budget">
+            <option value="">Selecione</option>
+            <option>Prefiro conversar sobre isso</option>
+            <option>Até R$ 1.000</option>
+            <option>R$ 1.000 a R$ 3.000</option>
+            <option>Acima de R$ 3.000</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Continuar no WhatsApp <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© <span id="year">2026</span> Enzo Sonego</span>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<!-- ============ JANELA: PROJETO AMPLIADO ============ -->
+<dialog id="projectDialog" class="dialog dialog-project" aria-labelledby="pd-title" aria-describedby="pd-desc">
+  <button type="button" class="dialog-close" data-close aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+  <div class="detail">
+    <div class="detail-left">
+      <p class="tiny-label"><svg class="icon icon-xs"><use href="#i-maximize"/></svg> VISUALIZAÇÃO DO PROJETO</p>
+      <figure class="detail-frame">
+        <div class="browser-bar"><span class="dots">● ● ●</span><span class="bar-name" id="pd-bar-name"></span><span>↗</span></div>
+        <img id="pd-image" class="detail-image" alt="">
+      </figure>
+      <button type="button" class="btn-outline" id="openZoom"><svg class="icon icon-sm"><use href="#i-maximize"/></svg> Ver imagem em tela cheia</button>
+      <p class="muted tiny-note" id="pd-note"></p>
+    </div>
+    <div class="detail-right">
+      <div>
+        <p class="tiny-label" id="pd-category"></p>
+        <h2 class="detail-title" id="pd-title"></h2>
+        <p class="muted detail-desc" id="pd-desc"></p>
+        <div class="tags" id="pd-tags" aria-label="Tecnologias utilizadas"></div>
+      </div>
+      <div><h3>O objetivo</h3><p class="muted small" id="pd-problem"></p></div>
+      <div><h3>Funcionalidades</h3><ul class="muted small feature-list" id="pd-features"></ul></div>
+      <div><h3>Por trás da interface</h3><p class="muted small" id="pd-impl"></p></div>
+      <div class="detail-links">
+        <a id="pd-demo" class="link-small" href="#" target="_blank" rel="noopener noreferrer">Visitar site <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a>
+        <a id="pd-repo" class="link-small" href="#" target="_blank" rel="noopener noreferrer">Código no GitHub <svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <p class="muted tiny-note" id="pd-private" hidden>Repositório privado · acesso mediante permissão.</p>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ JANELA: IMAGEM EM TELA CHEIA COM ZOOM ============ -->
+<dialog id="zoomDialog" class="dialog dialog-zoom" aria-label="Captura em alta definição">
+  <button type="button" class="dialog-close" data-close aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+  <div class="zoom-toolbar">
+    <span class="tiny-label zoom-title">CAPTURA EM ALTA DEFINIÇÃO</span>
+    <button type="button" class="btn-square" id="zoomOut" aria-label="Diminuir zoom"><svg class="icon"><use href="#i-zoom-out"/></svg></button>
+    <span class="zoom-value" id="zoomValue">100%</span>
+    <button type="button" class="btn-square" id="zoomIn" aria-label="Aumentar zoom"><svg class="icon"><use href="#i-zoom-in"/></svg></button>
+    <button type="button" class="btn-square btn-square-text" id="zoomReset">Ajustar</button>
+  </div>
+  <div class="zoom-body"><img id="zoomImage" class="zoom-image" alt=""></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+PORTFÓLIO — Enzo Sonego (HTML, CSS e JavaScript)
+
+Arquivos:
+- index.html  -> o conteúdo da página (textos das seções)
+- style.css   -> cores, tamanhos e animações
+- script.js   -> projetos, filtros, janelas, zoom e formulário
+                 (os dados dos projetos e seus contatos ficam no começo do arquivo)
+- images/     -> todas as fotos e capturas de tela
+- favicon.png -> ícone da aba do navegador
+
+Como publicar na Vercel:
+1. Descompacte esta pasta.
+2. Em vercel.com, clique em "Add New > Project" e envie a pasta
+   (ou coloque no GitHub e importe o repositório).
+3. Não precisa configurar nada: é um site estático.
