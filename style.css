@@ -216,7 +216,7 @@ section[id] { scroll-margin-top: 5rem; }
 .dots { letter-spacing: .1em; }
 .bar-name { margin-inline: .5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .preview-image, .detail-image {
-  display: block; width: 100%; height: calc(100% - 2rem); object-fit: contain; background: hsl(var(--background));
+  display: block; width: 100%; height: calc(100% - 2rem); object-fit: cover; background: hsl(var(--background));
 }
 .preview-image { transition: transform .5s ease; }
 .project:hover .preview-image { transform: scale(1.02); }

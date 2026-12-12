@@ -49,7 +49,7 @@ const PROJECTS = [
     description: "Jogo didático de navegador inspirado em Vidas Secas, sobre seca, escolhas e migração forçada.", technologies: ["JavaScript"],
     problem: "Criar uma experiência didática de navegador sobre seca, escolhas e migração forçada.",
     repository: "https://github.com/enzosonego10/caderno-de-retirante", publicRepository: false,
-    image: "images/caderno-retirante-preview.webp", imageLarge: "images/caderno-retirante-hd.webp", focal: "50% 50%",
+    image: "images/caderno-retirante-preview.webp", imageLarge: "images/caderno-retirante-hd.webp", focal: "50% 0%",
     features: ["Jogo didático de navegador", "Tema inspirado em Vidas Secas", "Repositório privado"],
     implementation: "O repositório identifica o projeto como uma aplicação em JavaScript.",
     note: "Captura da introdução do jogo didático. O repositório é privado.",
